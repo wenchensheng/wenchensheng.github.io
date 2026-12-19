@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chensheng Wen — Healthcare BI & AI Agents</title>
+<meta name="description" content="Healthcare BI specialist (Epic Cogito, SQL, Python) building AI agents for claims data. Projects, writing, and open source.">
+<style>
+  :root { --bg:#ffffff; --ink:#1a1d21; --muted:#5b6470; --line:#e6e9ee; --card:#f7f8fa; --accent:#0b5fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121519; --ink:#e8ebef; --muted:#9aa4b2; --line:#262c34; --card:#1a1f26; --accent:#6ea8ff; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
+  header h1 { font-size:2.1rem; margin:0 0 6px; }
+  header .role { font-size:1.1rem; color:var(--accent); font-weight:600; margin:0 0 10px; }
+  header p { color:var(--muted); max-width:640px; margin:0 0 16px; }
+  .links a { margin-right:14px; color:var(--accent); text-decoration:none; font-weight:600; font-size:.95rem; }
+  .links a:hover { text-decoration:underline; }
+  h2 { font-size:1.25rem; margin:40px 0 14px; padding-bottom:6px; border-bottom:2px solid var(--line); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:12px; }
+  .card h3 { margin:0 0 4px; font-size:1.02rem; }
+  .card h3 a { color:var(--ink); text-decoration:none; }
+  .card h3 a:hover { color:var(--accent); }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  .tag { display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--accent); margin-bottom:6px; }
+  .highlight { border-left:4px solid var(--accent); }
+  ul.skills { color:var(--muted); padding-left:18px; }
+  ul.skills li { margin-bottom:4px; }
+  footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Chensheng Wen</h1>
+    <p class="role">Healthcare BI Specialist · Epic Cogito / Clarity / Caboodle · SQL &amp; Python</p>
+    <p>Business Intelligence Specialist at Northwell Health. I build reporting and analytics for clinical and operational leaders — and I like work where the number has to be <em>right</em>, not just plausible: reconciled, documented, and explained in plain language. Lately I also build AI agents for claims data, and write up what the traces prove. All data in my public projects is public or synthetic.</p>
+    <div class="links">
+      <a href="https://github.com/wenchensheng">GitHub</a>
+      <a href="https://dev.to/wenchensheng">DEV</a>
+      <a href="https://www.kaggle.com/cookiesk">Kaggle</a>
+      <a href="https://public.tableau.com/app/profile/chensheng.wen">Tableau Public</a>
+    </div>
+  </header>
+
+  <h2>Writing</h2>
+  <div class="card highlight">
+    <span class="tag">Sentry Agent Tracing Challenge · DEV · Dec 2026</span>
+    <h3><a href="https://dev.to/wenchensheng/i-traced-my-healthcare-claims-agent-with-sentry-the-loop-got-cheaper-then-the-trace-caught-a-35np">I Traced My Healthcare Claims Agent with Sentry — the Loop Got Cheaper, Then the Trace Caught a Confidently Wrong Answer</a></h3>
+    <p>My claims agent gave two different wrong answers to the same question. The output alone would never have told me — the trace did. Harness waste measured, an efficiency headline humbled by a real model, a four-layer failure chain, and the fix verified in the traces.</p>
+  </div>
+
+  <h2>Featured projects</h2>
+  <div class="card">
+    <h3><a href="https://github.com/wenchensheng/carelens-sentry">carelens-sentry</a></h3>
+    <p>A claims analyst agent (600 synthetic claims, no PHI) with manual Sentry GenAI instrumentation — two loop modes and two model backends, so the traces can indict the first version and acquit the second.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/wenchensheng/healthcare-reporting-warehouse">healthcare-reporting-warehouse</a></h3>
+    <p>A hospital reporting warehouse built the way reporting teams build them: normalized source layer, SQL ETL into a star schema, validation checks run as tests, 10 documented monthly reports, searchable data dictionary and ERD site.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/wenchensheng/telehealth-access-explorer">telehealth-access-explorer</a></h3>
+    <p>Where do Medicare patients still use telehealth, and who depends on it most? SQL + Python analysis of public CMS data (2020–2026) behind a phone-first app with state trends and equity gaps.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/wenchensheng/clinic-pocket-huddle">clinic-pocket-huddle</a></h3>
+    <p>A phone app for the clinic manager's 8am huddle: today's no-show risk with a suggested action per appointment, yesterday's KPIs vs target, and 12-week trends. SQL, Python, scikit-learn on synthetic data.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/wenchensheng/hybrid-clinic-kpi-dashboard">hybrid-clinic-kpi-dashboard</a></h3>
+    <p>Virtual vs in-person primary care compared on access, attendance, productivity and revenue across a six-clinic network, with CMS Medicare data as national context.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/wenchensheng/healthcare-cost-prediction">healthcare-cost-prediction</a></h3>
+    <p>Gradient-boosting pipelines for individual healthcare cost prediction, packaged as a modular, unit-tested Python project with CI.</p>
+  </div>
+
+  <h2>Competitions</h2>
+  <div class="card highlight">
+    <span class="tag">Kaggle · 1st of 78 teams</span>
+    <h3>Predictive Modeling for Healthcare Costs in Vietnam</h3>
+    <p>Public leaderboard RMSE 2.24397 (Nov 25, 2026). Six submissions improving 2.69057 → 2.24397, driven by leakage-safe household features, segment target encoding, and a CatBoost blend. <a href="https://github.com/wenchensheng/healthcare-cost-prediction/tree/main/kaggle-vietnam">Writeup</a></p>
+  </div>
+
+  <h2>Open source</h2>
+  <div class="card">
+    <h3><a href="https://github.com/OHDSI/actions/pull/1">OHDSI / HADES — reusable package-check workflow</a></h3>
+    <p>Implements the long-standing request in OHDSI/Hades#10 for central GitHub Actions shared by all HADES R packages, solved with a reusable workflow invoked with <code>secrets: inherit</code>.</p>
+  </div>
+
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li><strong>Epic reporting:</strong> Cogito, Clarity Data Model, Caboodle Data Model (certified)</li>
+    <li><strong>Data:</strong> SQL (window functions, ETL, star-schema modeling, data-quality testing), Python (pandas, scikit-learn)</li>
+    <li><strong>BI &amp; delivery:</strong> Power BI, Tableau, GitHub Pages dashboards and reporting sites</li>
+    <li><strong>AI agents:</strong> tool-using agent harnesses, GenAI observability (Sentry), local LLMs (Ollama)</li>
+  </ul>
+
+  <footer>New York · All public projects use public or synthetic data — no PHI, ever.</footer>
+</div>
+</body>
+</html>
